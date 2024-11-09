@@ -1,0 +1,1 @@
+[2024-9-11] Changed heads to instruction-following fashion, enable models without special tokens to be used in data collection.
